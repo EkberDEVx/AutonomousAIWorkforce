@@ -1,0 +1,5 @@
+-- Initial Phase 4 persistence schema.
+-- Applied by TaskRepository.initialize() for local SQLite deployments.
+-- Alembic remains the migration mechanism for PostgreSQL deployments.
+-- Task and event tables are intentionally created by the typed repository.
+-- This placeholder is documentation-only until Alembic migrations are introduced.
